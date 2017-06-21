@@ -3,5 +3,5 @@ The following command will publish all of the artifacts to Bintray as drafts whi
 ```
 export BINTRAY_USER="agramian"
 export BINTRAY_API_KEY="YOUR_BINTRAY_API_KEY_HERE"
-./gradlew: clean library:prepareArtifacts :library:bintrayUploadAll
+./gradlew clean library:prepareArtifacts :library:bintrayUploadAll
 ```
